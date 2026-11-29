@@ -2,17 +2,17 @@
 #ifndef keyer_pin_settings_h
 #define keyer_pin_settings_h
 
-#define paddle_left 2
-#define paddle_right 5
-#define tx_key_line_1 11       // (high = key down/tx on)
-#define tx_key_line_2 12
+#define paddle_left 13
+#define paddle_right 12
+#define tx_key_line_1 10       // (high = key down/tx on)
+#define tx_key_line_2 0
 #define tx_key_line_3 0
 #define tx_key_line_4 0
 #define tx_key_line_5 0
 #define tx_key_line_6 0
-#define sidetone_line 4         // connect a speaker for sidetone
+#define sidetone_line 8         // connect a speaker for sidetone
 #define potentiometer A0        // Speed potentiometer (0 to 5 V) Use pot from 1k to 10k
-#define ptt_tx_1 0              // PTT ("push to talk") lines
+#define ptt_tx_1 9              // PTT ("push to talk") lines
 #define ptt_tx_2 0              //   Can be used for keying fox transmitter, T/R switch, or keying slow boatanchors
 #define ptt_tx_3 0              //   These are optional - set to 0 if unused
 #define ptt_tx_4 0
@@ -25,7 +25,7 @@
 
 #ifdef FEATURE_BUTTONS
   #define analog_buttons_pin A1
-  #define command_mode_active_led 0
+  #define command_mode_active_led 7
 #endif //FEATURE_BUTTONS
 
 /*
@@ -36,39 +36,39 @@ FEATURE_SIDETONE_SWITCH
 */
 
 #ifdef FEATURE_SIDETONE_SWITCH
-  #define SIDETONE_SWITCH 8
+  #define SIDETONE_SWITCH 0
 #endif //FEATURE_SIDETONE_SWITCH
 
 
 //lcd pins
 #if defined(FEATURE_LCD_4BIT) || defined(FEATURE_LCD_8BIT)
-  #define lcd_rs A2
-  #define lcd_enable 10  // pin 10 is used by Ethernet shield and will conflict with that
-  #define lcd_d4 6
-  #define lcd_d5 7
-  #define lcd_d6 8
-  #define lcd_d7 9
+  #define lcd_rs 0
+  #define lcd_enable 0  // pin 10 is used by Ethernet shield and will conflict with that
+  #define lcd_d4 0
+  #define lcd_d5 0
+  #define lcd_d6 0
+  #define lcd_d7 0
 #endif //FEATURE_LCD_4BIT || defined(FEATURE_LCD_8BIT)
 
 #if defined(FEATURE_LCD_8BIT) // addition four data lines for 8 bit LCD control
-  #define lcd_d0 20
-  #define lcd_d1 21
-  #define lcd_d2 22
-  #define lcd_d3 23
+  #define lcd_d0 0
+  #define lcd_d1 0
+  #define lcd_d2 0
+  #define lcd_d3 0
 #endif //FEATURE_LCD_4BIT || defined(FEATURE_LCD_8BIT)
 
 #ifdef FEATURE_LCD1602_N07DH
-  #define lcd_rs 8
-  #define lcd_enable 9
-  #define lcd_d4 4
-  #define lcd_d5 5
-  #define lcd_d6 6
-  #define lcd_d7 7
+  #define lcd_rs 0
+  #define lcd_enable 0
+  #define lcd_d4 0
+  #define lcd_d5 0
+  #define lcd_d6 0
+  #define lcd_d7 0
 #endif //FEATURE_LCD1602_N07DH
 
 //ps2 keyboard pins
 #ifdef FEATURE_PS2_KEYBOARD
-  #define ps2_keyboard_data A3
+  #define ps2_keyboard_data 2
   #define ps2_keyboard_clock 3    // this must be on an interrupt capable pin!
 #endif //FEATURE_PS2_KEYBOARD
 
@@ -81,9 +81,9 @@ FEATURE_SIDETONE_SWITCH
 #endif //FEATURE_ROTARY_ENCODER
 
 #ifdef FEATURE_LED_RING
-  #define led_ring_sdi    A10 //2    //Data
-  #define led_ring_clk    A9 //3    //Clock
-  #define led_ring_le     A8 //4    //Latch
+  #define led_ring_sdi    0 //2    //Data
+  #define led_ring_clk    0 //3    //Clock
+  #define led_ring_le     0 //4    //Latch
 #endif //FEATURE_LED_RING
 
 #define correct_answer_led 0
@@ -94,7 +94,7 @@ FEATURE_SIDETONE_SWITCH
 #endif //FEATURE_PTT_INTERLOCK
 
 #ifdef FEATURE_STRAIGHT_KEY
-  #define pin_straight_key 52
+  #define pin_straight_key 0
 #endif //FEATURE_STRAIGHT_KEY
 
 // FEATURE_CW_DECODER & OPTION_CW_DECODER_GOERTZEL_AUDIO_DETECTOR
@@ -104,7 +104,7 @@ FEATURE_SIDETONE_SWITCH
 #define cw_decoder_indicator 0       // Output - goes HIGH when cw tone is detected by OPTION_CW_DECODER_GOERTZEL_AUDIO_DETECTOR
 
 #if defined(FEATURE_COMPETITION_COMPRESSION_DETECTION)
-  #define compression_detection_pin 13
+  #define compression_detection_pin 0
 #endif //FEATURE_COMPETITION_COMPRESSION_DETECTION
 
 #if defined(FEATURE_SLEEP)
@@ -120,24 +120,24 @@ FEATURE_SIDETONE_SWITCH
 #endif
 
 #ifdef FEATURE_4x4_KEYPAD
-  #define Row3 33
-  #define Row2 32
-  #define Row1 31
-  #define Row0 30
-  #define Col3 37
-  #define Col2 36
-  #define Col1 35
-  #define Col0 34
+  #define Row3 0
+  #define Row2 0
+  #define Row1 0
+  #define Row0 0
+  #define Col3 0
+  #define Col2 0
+  #define Col1 0
+  #define Col0 0
 #endif
 
 #ifdef FEATURE_3x4_KEYPAD
-  #define Row3 33
-  #define Row2 32
-  #define Row1 31
-  #define Row0 30
-  #define Col2 36
-  #define Col1 35
-  #define Col0 34
+  #define Row3 0
+  #define Row2 0
+  #define Row1 0
+  #define Row0 0
+  #define Col2 0
+  #define Col1 0
+  #define Col0 0
 #endif
 
 #ifdef FEATURE_SEQUENCER
